@@ -1,6 +1,6 @@
 let accessToken = "";
 const clientID = "dd853d4d1e124034aa206682b1396201";
-const redirectUrl = "http://[::1]:5173/callback";
+const redirectUrl = "https://jammmingtunes.netlify.app/";
 const scope = "playlist-modify-public";
 
 function generateCodeVerifier(length = 128) {
